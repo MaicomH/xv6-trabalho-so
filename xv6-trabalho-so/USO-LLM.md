@@ -2,8 +2,6 @@
 
 Conforme a Seção 4 do enunciado (*Declaração de uso de LLM*), este documento registra de forma transparente como ferramentas de Inteligência Artificial foram utilizadas durante o desenvolvimento, revisão e documentação deste trabalho.
 
-> **Nota para o grupo:** as versões exatas do Claude Code e do Gemini não foram informadas; o enunciado só exige isso "quando disponível", então deixem assim se não souberem precisar. Se quiserem mais detalhe nos itens 1 e 4 da Seção 3 (prompts específicos, como já há nos itens 2 e 3), é só complementar — não é obrigatório para a entrega.
-
 ---
 
 ## 1. Ferramentas, Modelos e Integrantes
